@@ -1,0 +1,39 @@
+.background-container{
+    background-color: black;
+}
+    
+.bulb-image{
+    width:150px;
+}
+.cat-image{
+    width:300px;
+}
+.switch-board-container{
+  background-color: grey;
+  border-radius:20px;
+  padding-left: 32px;
+  padding-right: 32px;
+  padding-top: 16px;
+  padding-bottom: 16px;
+  margin:16px;
+}
+.heading{
+    color:white;
+    font-style: oblique;
+    font-size: 48px;
+    margin-bottom:24px;
+}
+.switch-off{
+    background-color: red;
+    border-style: none;
+    border-radius: 8px;
+    width:99px;
+    height:44px;
+}
+.switch-on{
+    
+    border-style: none;
+    border-radius: 8px;
+    width:99px;
+    height:44px;
+}
